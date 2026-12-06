@@ -10,16 +10,16 @@
   },
   "dependencies": {
     "nuxt": "4.6.2",
-    "vue": "3.5.45",
-    "@nuxt/ui": "4.12.2",
-    "@iconify-json/lucide": "1.2.155",
+    "vue": "3.5.47",
+    "@nuxt/ui": "4.13.1",
+    "@iconify-json/lucide": "1.2.163",
     "tailwindcss": "4.3.5",
-    "@nuxt/kit": "4.6.4",
-    "@nuxtjp/declarative-ui": "0.10.0",
+    "@nuxt/kit": "4.7.1",
+    "@nuxtjp/declarative-ui": "0.10.1",
     "@crowsi/interaction-transport": "0.10.1"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "typescript": "7.0.2",
     "vue-tsc": "3.3.14"
   },
